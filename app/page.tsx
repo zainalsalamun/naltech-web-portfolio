@@ -51,6 +51,7 @@ const projects = [
   { slug: 'nala-soda', type: 'Food & Beverage', name: 'Nala Soda', result: 'Interactive beverage launch experience', theme: 'soda', number: '36' },
   { slug: 'pixi-creative', type: 'Event Organizer & MICE Planner', name: 'PIXI CREATIVE', result: 'Interactive event budget simulator & MICE planner', theme: 'pixi', number: '37' },
   { slug: 'umrah-checklist', type: 'Travel Utility', name: 'Checklist Umrah', result: 'Interactive 10-day preparation checklist', theme: 'umrah', number: '38', href: '/umrah-checklist' },
+  { slug: 'naltech-attendance', type: 'Web & Mobile Application', name: 'Naltech Attendance', result: 'Absensi karyawan · Dalam pengembangan', theme: 'space', number: '39', href: '/projects/naltech-attendance' },
 ];
 
 const services = [

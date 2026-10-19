@@ -11,6 +11,11 @@ interface RouteConfig {
 
 const siteRoutes: RouteConfig[] = [
   {
+    path: '/projects/naltech-attendance',
+    changeFrequency: 'monthly',
+    priority: 0.8,
+  },
+  {
     path: '',
     changeFrequency: 'weekly',
     priority: 1.0,
