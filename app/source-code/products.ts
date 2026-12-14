@@ -1,0 +1,22 @@
+export const products = [
+  { slug: 'senja-coffee', name: 'Senja Coffee', category: 'Food & Beverage', image: '/coffee/hero-cafe.jpg', color: '#653c2b', description: 'Cerita brand kopi Anda, disajikan lewat tampilan editorial yang hangat.', features: ['Landing page coffee shop', 'Presentasi menu dan cerita brand', 'Layout responsif untuk desktop dan mobile'] },
+  { slug: 'ruang-arsitek', name: 'RUANG / STUDIO', category: 'Company Profile', image: '/architecture/hero-villa.jpg', color: '#596557', description: 'Ruang digital untuk menampilkan karya arsitektur dan identitas studio.', features: ['Portfolio arsitektur', 'Presentasi layanan studio', 'Kalkulator estimasi biaya bangunan'] },
+  { slug: 'lumiere-skincare', name: 'Lumière', category: 'Beauty & Lifestyle', image: '/lumiere/hero-products.webp', color: '#9c7866', description: 'Perkenalkan brand skincare lewat pengalaman visual yang bersih dan lembut.', features: ['Landing page brand skincare', 'Presentasi produk dan bahan', 'Layout responsif'] },
+  { slug: 'laundro', name: 'Laundro', category: 'Layanan & Bisnis', image: '/laundro/hero-laundro.jpg', color: '#416c8c', description: 'Tampilkan layanan laundry dengan alur yang mudah dipahami pelanggan.', features: ['Landing page layanan laundry', 'Presentasi layanan pickup', 'Kalkulator interaktif'] },
+  { slug: 'lensa-cerita', name: 'Lensa Cerita', category: 'Company Profile', image: '/photo/hero-photo.jpg', color: '#735c45', description: 'Biarkan hasil foto menjadi cerita utama portfolio kreatif Anda.', features: ['Portfolio fotografi', 'Galeri karya interaktif', 'Widget pemesanan sesi foto'] },
+  { slug: 'nalajewels', name: 'NalaJewels', category: 'Beauty & Lifestyle', image: '/jewelry/hero-mother-child.jpg', color: '#876c43', description: 'Etalase perhiasan dengan nuansa elegan dan fokus pada detail produk.', features: ['Landing page brand perhiasan', 'Showcase model perhiasan', 'Layout responsif'] },
+  { slug: 'laras', name: 'Laras — Menjemput Pagi', category: 'Beauty & Lifestyle', image: '/source-code/laras.jpg', color: '#2a4940', description: 'Cerita pendakian dari lembah hingga puncak dengan panorama yang bergerak saat digulir.', features: ['Paralaks berbasis Canvas', 'Navigasi tiga bab', 'Gerakan mengikuti posisi scroll'], standalone: true },
+  { slug: 'terana-mineral', name: 'Terana Mineral', category: 'Company Profile', image: '/source-code/terana-mineral.jpg', color: '#83543a', description: 'Profil pertambangan tembaga dengan tur interaktif dari penggalian hingga reklamasi.', features: ['Animasi ekskavator dan armada', 'Tahapan pengolahan bijih', 'Informasi keberlanjutan'], standalone: true },
+  { slug: 'sela-sangrai', name: 'Sela Sangrai', category: 'Food & Beverage', image: '/source-code/sela-sangrai.jpg', color: '#345241', description: 'Studio kopi dengan ilustrasi interaktif perjalanan biji dari panen sampai sangrai.', features: ['Tur produksi animasi SVG', 'Katalog tiga profil sangrai', 'Panduan seduh per produk'], standalone: true },
+  { slug: 'kedai-sela', name: 'Kedai Sela', category: 'Food & Beverage', image: '/source-code/kedai-sela.jpg', color: '#173b32', description: 'Website kedai kopi dengan cerita fotografis dari bar hingga meja tamu.', features: ['Transisi foto mengikuti scroll', 'Filter kopi dan kudapan', 'Harga dan jam buka'], standalone: true },
+  { slug: 'pangkas-sudut', name: 'Pangkas Sudut', category: 'Layanan & Bisnis', image: '/source-code/pangkas-sudut.jpg', color: '#172f43', description: 'Barbershop lingkungan dengan tarif, pilihan paket, dan estimasi waktu selesai.', features: ['Filter layanan pangkas', 'Simulasi biaya dan durasi', 'Informasi program pelanggan'], standalone: true },
+  { slug: 'nala-barbershop', name: 'NALA Barbershop', category: 'Layanan & Bisnis', image: '/source-code/nala-barbershop.jpg', color: '#342c26', description: 'Barbershop Yogyakarta dengan tujuh adegan fotografis dan pilihan gaya yang terhubung ke simulasi reservasi.', features: ['Galeri 12 gaya rambut', 'Filter dan pilihan barber', 'Simulasi jadwal dan biaya'], standalone: true },
+];
+
+export function inquiryUrl(name?: string) {
+  return `https://wa.me/6281573550017?text=${encodeURIComponent(name ? `Halo Naltech, saya tertarik source code ${name}. Boleh info harga, isi paket, lisensi, dan ketersediaannya?` : 'Halo Naltech, saya ingin bertanya tentang source code dan bantuan custom website.')}`;
+}
+
+export function demoUrl(product: (typeof products)[number]) {
+  return product.standalone ? `/source-code/${product.slug}/demo` : `/demo/${product.slug}`;
+}
