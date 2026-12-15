@@ -2,6 +2,24 @@
 
 Website portfolio Naltech untuk menampilkan beberapa contoh landing page kepada calon klien dalam satu codebase. Setiap contoh dapat memiliki identitas visual dan konten berbeda, tetapi tetap memakai struktur serta komponen yang dapat digunakan kembali.
 
+## Pratinjau portofolio
+
+[![Beranda Naltech Studio di desktop dengan contoh desain website arsitektur](docs/screenshots/naltech.jpg)](https://studio.naltech.web.id/)
+
+### Demo desktop
+
+| Senja Coffee | RUANG/STUDIO |
+| --- | --- |
+| [![Halaman Senja Coffee dengan foto interior kedai](docs/screenshots/senja.jpg)](https://studio.naltech.web.id/demo/senja-coffee) | [![Halaman studio arsitektur dengan contoh hunian dan tombol konsultasi](docs/screenshots/ruang.jpg)](https://studio.naltech.web.id/demo/ruang-arsitek) |
+
+### Tampilan mobile
+
+| Beranda Naltech | NALA Sneakers · Lapisan Flux 01 | NALA Sneakers · Detail Ridge 05 |
+| --- | --- | --- |
+| [![Beranda Naltech dengan tombol Mulai project dan Lihat portfolio](docs/screenshots/naltech-mobile.jpg)](https://studio.naltech.web.id/) | [![Model 3D Flux 01 dengan empat lapisan sepatu terpisah saat halaman digulir](docs/screenshots/flux.jpg)](https://studio.naltech.web.id/demo/nala-sneakers) | [![Model Ridge 05 Olive dengan pilihan ukuran dan tombol Masukkan ke tas](docs/screenshots/ridge.jpg)](https://studio.naltech.web.id/demo/nala-sneakers#koleksi) |
+
+[Tonton tur desktop dan mobile](https://studio.naltech.web.id/#nala-sneakers) atau [coba demo 3D NALA Sneakers](https://studio.naltech.web.id/demo/nala-sneakers).
+
 ## Teknologi
 
 - Next.js 16 dan React 19
@@ -33,6 +51,7 @@ npm run lint
 ## Halaman yang tersedia
 
 - `/` — landing page dan katalog utama Naltech
+- `/demo/nala-sneakers` — toko sepatu dengan animasi 3D saat digulir, katalog interaktif, dan simulasi checkout
 - `/demo/senja-coffee` — contoh website coffee shop
 - `/demo/ruang-arsitek` — contoh website studio arsitektur
 - `/demo/lumiere-skincare` — contoh website skincare
