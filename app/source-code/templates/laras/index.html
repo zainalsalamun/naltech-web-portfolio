@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="id">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Laras — Menjemput pagi</title>
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#092f32;color:#ffefc8;font:17px/1.5 "DM Sans",Arial,sans-serif}canvas{position:fixed;inset:0;width:100%;height:100%;z-index:-1}header{position:absolute;top:0;width:100%;display:flex;justify-content:space-between;align-items:center;padding:20px 6vw;color:#203d38;border-bottom:1px solid #203d3833}strong{font: bold 30px Georgia}a{color:inherit;text-underline-offset:5px}header a{font-size:15px}section{min-height:100svh;display:flex;flex-direction:column;justify-content:flex-end;align-items:flex-start;padding:8vh 7vw;background:linear-gradient(0deg,#092f32de,transparent 52%)}h1,h2{font:normal clamp(58px,8vw,116px)/.95 Georgia,serif;letter-spacing:-.06em;margin:0}h1 i{color:#ffd49b}p{max-width:36ch;margin:18px 0}section a{display:inline-block;border:1px solid #ffefc896;padding:9px 22px;border-radius:99px;text-decoration:none}section a:hover{background:#ffefc8;color:#123c37}.meter{position:fixed;bottom:0;height:4px;background:#ffca85;width:100%;transform-origin:left;transform:scaleX(0)}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+<canvas aria-hidden="true"></canvas>
+<header><strong>❋ Laras</strong><a href="#puncak">Ke puncak</a></header>
+<main>
+<section id="awal"><h1>Menjemput <i>pagi.</i></h1><p>Langit masih merah ketika langkah pertama meninggalkan lembah.</p><a href="#hutan">Mulai mendaki</a></section>
+<section id="hutan"><h2>Di sela pinus.</h2><p>Tanah meredam bunyi langkah. Di antara pucuk-pucuk gelap, sepotong langit mulai terang.</p><a href="#puncak">Lanjut ke puncak</a></section>
+<section id="puncak"><h2>Sampai di cahaya.</h2><p>Dari atas sini, hutan yang tadi terasa tak berujung hanya tampak seperti lipatan kecil di kaki gunung.</p><a href="#awal">Kembali ke lembah</a></section>
+</main><div class="meter"></div>
+<script>
+const canvas=document.querySelector('canvas'), ctx=canvas.getContext('2d'), meter=document.querySelector('.meter');
+const reduced=matchMedia('(prefers-reduced-motion: reduce)');
+const fraction=n=>n-Math.floor(n);
+const noise=i=>fraction(Math.sin(i*127.1+311.7)*43758.5453);
+function ridge(x,layer){
+  const step=layer===1?170:95,i=Math.floor(x/step),t=fraction(x/step);
+  return (noise(i+layer*31)*(1-t)+noise(i+1+layer*31)*t)*(.11+layer*.009)+.018*Math.sin(x*.023+layer);
+}
+function draw(){
+ const w=innerWidth,h=innerHeight,d=Math.min(devicePixelRatio||1,2);
+ if(canvas.width!==Math.round(w*d)||canvas.height!==Math.round(h*d)){canvas.width=Math.round(w*d);canvas.height=Math.round(h*d)}
+ ctx.setTransform(d,0,0,d,0,0);
+ const progress=Math.max(0,Math.min(1,scrollY/Math.max(1,document.documentElement.scrollHeight-h)));
+ meter.style.transform='scaleX('+progress+')';
+ const p=reduced.matches?Math.round(progress*2)/2:progress;
+ const sky=ctx.createLinearGradient(0,0,0,h*.78);
+ sky.addColorStop(0,'hsl('+(23+15*p)+' 76% '+(72+9*p)+'%)');sky.addColorStop(1,'#ffdfa8');
+ ctx.fillStyle=sky;ctx.fillRect(0,0,w,h);
+ const sunX=w*(.72-.09*p),sunY=h*(.34-.16*p),r=Math.min(w*.145,h*.18);
+ ctx.fillStyle='#fff0bb';ctx.beginPath();ctx.arc(sunX,sunY,r,0,Math.PI*2);ctx.fill();
+ for(let i=0;i<7;i++){const x=w*.38+noise(i)*w*.25+p*40,y=h*(.16+noise(i+17)*.15);ctx.strokeStyle='#634f43';ctx.beginPath();ctx.moveTo(x-6,y-2);ctx.quadraticCurveTo(x-2,y-2,x,y+2);ctx.quadraticCurveTo(x+3,y-2,x+7,y-1);ctx.stroke()}
+ const colors=['#c68e78','#aa7770','#82696a','#536666','#305457','#153e41'];
+ colors.forEach((color,l)=>{
+ const offset=p*(55+l*100),base=.32+l*.087-p*.033;
+ const top=x=>h*(base+ridge(x+offset,l));
+ ctx.fillStyle=color;ctx.beginPath();ctx.moveTo(-5,h);for(let x=-5;x<w+6;x+=5)ctx.lineTo(x,top(x));ctx.lineTo(w+6,h);ctx.fill();
+ if(l<3)return;
+ const gap=l===5?19:11;
+ for(let i=Math.floor(offset/gap)-4;i<(w+offset)/gap+4;i++){
+ const x=i*gap-offset,y=top(x)+4,size=(12+noise(i+l)*27)*(l-2)*Math.min(1,h/720);
+ ctx.fillRect(x-1,y-size*.4,2,size*.4);
+ for(let tier=0;tier<3;tier++){const tip=y-size+tier*size*.22,half=size*(.11+tier*.035);
+ ctx.beginPath();ctx.moveTo(x,tip);ctx.lineTo(x-half,tip+size*.46);ctx.lineTo(x+half,tip+size*.46);ctx.fill()}
+ }
+ });
+}
+let frame=0;function schedule(){if(!frame)frame=requestAnimationFrame(()=>{frame=0;draw()})}
+addEventListener('scroll',schedule,{passive:true});addEventListener('resize',schedule);reduced.addEventListener('change',schedule);draw();
+</script>
+</html>
