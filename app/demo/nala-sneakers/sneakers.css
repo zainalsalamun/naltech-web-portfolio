@@ -1,0 +1,37 @@
+.flux{font:16px/1.45 Arial,sans-serif;color:#181916;background:#e9e8e2}.flux button{cursor:pointer}.flux-story{height:520svh}.flux-stage{height:100svh;position:sticky;top:0;overflow:hidden;background:radial-gradient(ellipse at center,#faf9f5,#e1e0d9)}.flux header,.flux-bottom,.flux-palette,.flux header button{display:flex;align-items:center;gap:16px}.flux header,.flux-bottom{position:absolute;left:5%;right:5%;z-index:2;justify-content:space-between}.flux header{top:3%}.flux header b{font:italic 1000 37px Arial;letter-spacing:-.09em;margin-right:auto}.flux header span{font:14px Arial;vertical-align:top}.flux header button{background:#181916;color:white;border-radius:40px;padding:12px 20px;gap:8px}.flux h1,.flux h2{font:italic 1000 19vw/.9 Arial;letter-spacing:-.095em}.flux h1{position:absolute;top:17%;left:0;width:100%;text-align:center;padding-right:4%;white-space:nowrap}.flux canvas{width:100%;height:100%;position:absolute;inset:0;touch-action:pan-y;cursor:grab}.flux-shadow{position:absolute;top:73%;left:30%;width:40%;height:5%;background:#21170c40;filter:blur(19px);border-radius:100%}.flux-bottom{bottom:5%}.flux-bottom p{max-width:42ch;margin-top:6px}.flux-palette button{border-radius:50%;height:32px;width:32px}.flux-palette button[aria-pressed=true]{outline:2px solid;outline-offset:4px}.flux small,.flux-bottom strong{font:600 14px monospace;text-transform:uppercase}.flux section{display:grid;grid-template-columns:1fr 1fr;gap:6vw;background:#191a18;color:white;padding:9vw 7vw}.flux h2{font-size:9vw;margin:24px 0}.flux section a{text-decoration:underline;display:inline-block;margin-top:20px}.flux-sizes{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:18px}.flux-sizes button{padding:12px;border:1px solid #777}.flux-sizes button[aria-pressed=true]{background:white;color:#151515}.flux-buy{width:100%;background:#ff601f;color:#171713;padding:16px;margin:22px 0;font-weight:bold}.flux dialog{margin:auto;padding:30px;width:min(430px,94%);background:#faf9f5;color:#191919}.flux dialog::backdrop{background:#0009}.flux dialog>button:first-child{float:right}.flux dialog h3{font-size:26px;font-weight:bold;margin-bottom:18px}.flux dialog div{padding:14px 0;border-top:1px solid #999}.flux dialog div button{text-decoration:underline}.flux-error{position:absolute;top:55%;width:100%;text-align:center}
+@media(max-width:700px){.flux h1{top:24%}.flux header b{font-size:28px}.flux header{font-size:14px;gap:10px}.flux header button{padding:10px}.flux-bottom{flex-direction:column;align-items:start}.flux-bottom p{min-height:48px}.flux section{grid-template-columns:1fr;padding:55px 6%}.flux h2{font-size:18vw}.flux-shadow{top:60%;width:65%;left:17%}.flux-palette button{height:29px;width:29px}}
+
+@media(min-width:701px){.flux h1{top:10%;font-size:min(14vw,23vh);letter-spacing:-.075em}.flux-shadow{top:77%}}
+
+.nala-shop{padding:60px 5vw;background:white}
+.nala-shop h2{font-size:clamp(32px,5vw,72px);letter-spacing:-.07em}
+.shop-tools,.shop-tabs,.shop-tools button{display:flex;align-items:center;gap:10px}
+.shop-tools{justify-content:space-between;margin-bottom:18px}
+.shop-tools input,.shop-tools select{padding:12px;border:1px solid #bbb;border-radius:6px;min-width:0}
+.shop-tools input{flex:1}
+.shop-tabs{flex-wrap:wrap;margin-bottom:20px}
+.shop-tabs button{border-radius:30px;border:1px solid #ccc;padding:7px 15px}
+.shop-tabs button[aria-pressed=true]{background:#191a18;color:white}
+.shop-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:38px 20px;margin-top:18px}
+.shop-grid article{position:relative}
+.shop-card{display:grid;width:100%;text-align:left;gap:6px}
+.shop-card img{width:100%;aspect-ratio:1.4;object-fit:cover;background:#fafafa;transition:transform .25s}
+.shop-card:hover img{transform:scale(.96)}
+.shop-card small{font-size:12px;color:#666;margin-top:8px}
+.shop-card del{color:#767676;margin-left:6px}
+.shop-heart{position:absolute;right:0;top:0;padding:12px}
+.shop-heart[aria-pressed=true]{color:#e34717}
+.shop-preview{height:22vh;width:100%;object-fit:contain;mix-blend-mode:multiply}
+.flux dialog .flux-sizes button{color:#191919}
+.flux dialog .flux-sizes button[aria-pressed=true]{background:#191919;color:white}
+@media(max-width:700px){.shop-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 12px;font-size:14px}.shop-card img{aspect-ratio:1}.shop-tabs button{font-size:14px;padding:7px 10px}.shop-tools select{max-width:112px}.shop-card del{display:block;margin:0}.flux header{gap:7px;font-size:13px}}
+
+.flux dialog canvas{position:static;display:block}
+
+.shop-card img{height:auto;object-fit:contain}
+
+.flux .product-view{position:relative;margin:0 auto;width:min(100%,44vh);aspect-ratio:8/5;background:#faf9f5}
+.flux .product-view img,.flux .product-view canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:pan-y}
+
+.flux .product-view canvas:active{cursor:grabbing}
+.shop-card img{background-color:#faf9f5}
