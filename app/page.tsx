@@ -1,3 +1,4 @@
+import SneakerShowcase from './SneakerShowcase';
 import './home-themes.css';
 import './home-motion.css';
 import type { Metadata } from 'next';
@@ -323,6 +324,7 @@ export default function Home() {
             Diskusikan project Anda ↗
           </a>
         </header>
+        <SneakerShowcase />
         <p className="nl-swipe">Geser untuk melihat project lainnya →</p>
         <div className="nl-projects">
           {projects.map((project) => (
