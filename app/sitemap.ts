@@ -11,6 +11,12 @@ interface RouteConfig {
 
 const siteRoutes: RouteConfig[] = [
   {
+    path: '/demo/nala-sneakers',
+    changeFrequency: 'monthly',
+    priority: 0.85,
+    images: [`${siteUrl}/nala-sneakers/tour-desktop.jpg`],
+  },
+  {
     path: '/projects/naltech-attendance',
     changeFrequency: 'monthly',
     priority: 0.8,
