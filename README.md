@@ -6,6 +6,20 @@ Website portfolio Naltech untuk menampilkan beberapa contoh landing page kepada 
 
 [![Beranda Naltech Studio di desktop dengan contoh desain website arsitektur](docs/screenshots/naltech.jpg)](https://studio.naltech.web.id/)
 
+### NALA Cargo · Jakarta → Surabaya
+
+Ikuti perjalanan satu kontainer kuning dari depo di Jakarta menuju Surabaya. Gulir untuk melihat crane mengangkat kontainer ke truk, memindahkannya ke kapal di dermaga, lalu ikuti kapal menuju laut lepas.
+
+| Crane di depo | Pemuatan ke kapal |
+| --- | --- |
+| [![Crane di depo di desktop](docs/screenshots/nala-cargo/crane-1440.jpg)](https://studio.naltech.web.id/demo/nala-cargo) | [![Pemuatan ke kapal di desktop](docs/screenshots/nala-cargo/transfer-1440.jpg)](https://studio.naltech.web.id/demo/nala-cargo) |
+
+| Perjalanan truk | Pelayaran | Pelacakan kiriman |
+| --- | --- | --- |
+| [![Perjalanan truk di ponsel](docs/screenshots/nala-cargo/truk-390.jpg)](https://studio.naltech.web.id/demo/nala-cargo) | [![Pelayaran di ponsel](docs/screenshots/nala-cargo/laut-390.jpg)](https://studio.naltech.web.id/demo/nala-cargo) | [![Pelacakan kiriman di ponsel](docs/screenshots/nala-cargo/lacak-390.jpg)](https://studio.naltech.web.id/demo/nala-cargo) |
+
+[Coba demo NALA Cargo](https://studio.naltech.web.id/demo/nala-cargo) · [Pilih tahap perjalanan](https://studio.naltech.web.id/demo/nala-cargo#nc-route) · [Tonton video desktop dan mobile](https://studio.naltech.web.id/#nala-cargo)
+
 ### NALA Burger · The Big Stack
 
 Gulir untuk melihat delapan lapisan burger terpisah dan menyatu kembali. Pilih roti, jumlah patty, dan topping untuk melihat harga racikanmu sebelum simulasi checkout.
@@ -93,6 +107,7 @@ npm run lint
 ## Halaman yang tersedia
 
 - `/` — landing page dan katalog utama Naltech
+- `/demo/nala-cargo` — simulasi pengiriman kontainer dari depo ke kapal dan pelacakan kiriman
 - `/demo/nala-burger` — animasi lapisan burger, peracik menu interaktif, dan simulasi checkout
 - `/demo/nala-timepiece` — eksplorasi mesin jam 3D, personalisasi dan simulasi checkout
 - `/demo/nala-residence` — tur vila 3D dengan pilihan fasad dan denah interaktif
