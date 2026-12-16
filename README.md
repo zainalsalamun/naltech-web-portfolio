@@ -6,6 +6,20 @@ Website portfolio Naltech untuk menampilkan beberapa contoh landing page kepada 
 
 [![Beranda Naltech Studio di desktop dengan contoh desain website arsitektur](docs/screenshots/naltech.jpg)](https://studio.naltech.web.id/)
 
+### NALA Residence · Tur arsitektur 3D
+
+Gulir dari lahan kosong sampai Vila Aruna berdiri. Pilih warna fasad, lalu gunakan denah dua lantai untuk masuk ke ruangan yang ingin dilihat.
+
+| Struktur vila | Fasad dan kolam |
+| --- | --- |
+| [![Struktur dua lantai Vila Aruna saat proses pembangunan](docs/screenshots/nala-residence/struktur.jpg)](https://studio.naltech.web.id/demo/nala-residence) | [![Vila Aruna dengan fasad kayu dan kolam di halaman depan](docs/screenshots/nala-residence/vila.jpg)](https://studio.naltech.web.id/demo/nala-residence) |
+
+| Ruang keluarga · mobile | Kamar utama · mobile | Suasana malam · mobile |
+| --- | --- | --- |
+| [![Interior ruang keluarga](docs/screenshots/nala-residence/interior.jpg)](https://studio.naltech.web.id/demo/nala-residence) | [![Kamar tidur utama](docs/screenshots/nala-residence/utama.jpg)](https://studio.naltech.web.id/demo/nala-residence) | [![Vila dengan pencahayaan malam](docs/screenshots/nala-residence/malam.jpg)](https://studio.naltech.web.id/demo/nala-residence) |
+
+[Coba tur interaktif](https://studio.naltech.web.id/demo/nala-residence) · [Tonton video desktop dan mobile](https://studio.naltech.web.id/#nala-residence)
+
 ### Demo desktop
 
 | Senja Coffee | RUANG/STUDIO |
@@ -51,6 +65,7 @@ npm run lint
 ## Halaman yang tersedia
 
 - `/` — landing page dan katalog utama Naltech
+- `/demo/nala-residence` — tur vila 3D dengan pilihan fasad dan denah interaktif
 - `/demo/nala-sneakers` — toko sepatu dengan animasi 3D saat digulir, katalog interaktif, dan simulasi checkout
 - `/demo/senja-coffee` — contoh website coffee shop
 - `/demo/ruang-arsitek` — contoh website studio arsitektur
