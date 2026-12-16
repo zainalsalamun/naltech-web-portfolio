@@ -6,6 +6,20 @@ Website portfolio Naltech untuk menampilkan beberapa contoh landing page kepada 
 
 [![Beranda Naltech Studio di desktop dengan contoh desain website arsitektur](docs/screenshots/naltech.jpg)](https://studio.naltech.web.id/)
 
+### NALA Burger · The Big Stack
+
+Gulir untuk melihat delapan lapisan burger terpisah dan menyatu kembali. Pilih roti, jumlah patty, dan topping untuk melihat harga racikanmu sebelum simulasi checkout.
+
+| The Big Stack | Lapisan burger |
+| --- | --- |
+| [![Tampilan awal The Big Stack di desktop](docs/screenshots/nala-burger/hero-1440.jpg)](https://studio.naltech.web.id/demo/nala-burger) | [![Lapisan bahan burger saat halaman digulir](docs/screenshots/nala-burger/layers-1440.jpg)](https://studio.naltech.web.id/demo/nala-burger) |
+
+| Halaman awal · mobile | Racik sendiri · mobile | Tas belanja · mobile |
+| --- | --- | --- |
+| [![The Big Stack di layar ponsel](docs/screenshots/nala-burger/hero-390.jpg)](https://studio.naltech.web.id/demo/nala-burger) | [![Pilihan roti, patty, dan topping](docs/screenshots/nala-burger/builder-390.jpg)](https://studio.naltech.web.id/demo/nala-burger) | [![Rincian burger dan total harga di tas belanja](docs/screenshots/nala-burger/cart-390.jpg)](https://studio.naltech.web.id/demo/nala-burger) |
+
+[Coba demo NALA Burger](https://studio.naltech.web.id/demo/nala-burger) · [Racik burger](https://studio.naltech.web.id/demo/nala-burger#build) · [Tonton video desktop dan mobile](https://studio.naltech.web.id/#nala-burger)
+
 ### NALA Timepiece · Jam mekanis 3D
 
 Gulir untuk memisahkan lapisan Aureum 01 dan melihat roda gigi bergerak. Setelah jam terpasang kembali, putar model dan pilih warna casing, dial, serta jenis tali.
@@ -79,6 +93,7 @@ npm run lint
 ## Halaman yang tersedia
 
 - `/` — landing page dan katalog utama Naltech
+- `/demo/nala-burger` — animasi lapisan burger, peracik menu interaktif, dan simulasi checkout
 - `/demo/nala-timepiece` — eksplorasi mesin jam 3D, personalisasi dan simulasi checkout
 - `/demo/nala-residence` — tur vila 3D dengan pilihan fasad dan denah interaktif
 - `/demo/nala-sneakers` — toko sepatu dengan animasi 3D saat digulir, katalog interaktif, dan simulasi checkout
