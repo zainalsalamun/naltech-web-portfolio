@@ -14,6 +14,7 @@ const whatsappUrl = 'https://wa.me/6281573550017?text=Halo%20Naltech%2C%20saya%2
 const emailUrl = 'mailto:naltechai@gmail.com';
 
 const projects = [
+  { slug: 'nala-timepiece', type: 'Luxury Watches', name: 'NALA Timepiece', result: '3D mechanical scrollytelling', theme: 'timepiece', number: '42' },
   { slug: 'senja-coffee', type: 'Food & Beverage', name: 'Senja Coffee', result: 'Tropical editorial concept', theme: 'coffee', number: '01' },
   { slug: 'ruang-arsitek', type: 'Architecture & Interior Studio', name: 'RUANG/STUDIO', result: 'Architecture portfolio & building cost estimator', theme: 'space', number: '02' },
   { slug: 'lumiere-skincare', type: 'Beauty & Wellness', name: 'Lumière', result: 'Beauty commerce concept', theme: 'lumiere', number: '03' },

@@ -46,3 +46,9 @@
 @media(max-width:1100px){.nl-final>h2{width:calc(100% - 340px);font-size:clamp(54px,6.2vw,72px)}}
 @media(max-width:760px){.nl-final>h2{width:100%;font-size:clamp(50px,10vw,66px)}.nl-final{padding-bottom:285px}.nl-final-orb{opacity:.72}}
 @media(max-width:600px){.nl-final{padding-bottom:275px}.nl-final>h2{font-size:clamp(46px,13vw,60px);line-height:.9}}
+
+.nl-project-art.timepiece{background:linear-gradient(125deg,#1c1815,#715339)}
+.nl-project-art.timepiece .nl-project-browser{background:#161412;color:#f6e5c8}
+.nl-project-art.timepiece .nl-project-browser section{padding:28px 6%;background:linear-gradient(90deg,#151311 8%,transparent 71%),url('/nala-timepiece/0.webp') right center / auto 100% no-repeat}
+.nl-project-art.timepiece .nl-project-browser strong{font:400 clamp(26px,3.2vw,50px)/1 Georgia,serif;max-width:50%;letter-spacing:-.05em}
+.nl-project-art.timepiece .nl-project-browser b{background:#e6c493;color:#161412}
