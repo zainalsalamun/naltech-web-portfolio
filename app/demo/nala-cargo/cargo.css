@@ -1,0 +1,282 @@
+@font-face {
+  font-family: CargoDisplay;
+  src: url(/nala-cargo/anton.ttf);
+  font-display: swap;
+}
+.nc {
+  font:
+    16px Arial,
+    sans-serif;
+  color: #101522;
+  --blue: #154aff;
+}
+.nc article {
+  height: 680svh;
+}
+.nc section {
+  position: sticky;
+  top: 0;
+  height: 100svh;
+  overflow: hidden;
+  background: linear-gradient(#fff, #edece7 72%, #dadbd9);
+  transition: background-color 0.4s;
+}
+.nc canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.nc button {
+  background: none;
+  border: 0;
+  color: inherit;
+  font: inherit;
+  padding: 0;
+  cursor: pointer;
+}
+.nc header,
+.nc footer {
+  position: absolute;
+  left: 4%;
+  right: 4%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 10svh;
+}
+.nc header {
+  border-bottom: 1px solid #84889160;
+}
+.nc header button:first-child {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font: clamp(19px, 1.8vw, 34px) CargoDisplay;
+}
+.nc i {
+  width: 32px;
+  height: 24px;
+  transform: skew(-25deg);
+  background: repeating-linear-gradient(
+    90deg,
+    var(--blue) 0 8px,
+    transparent 8px 12px
+  );
+}
+.nc small,
+.nc header span,
+.nc footer {
+  font: 700 12px monospace;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+.nc header button:last-child {
+  background: var(--blue);
+  color: white;
+  padding: 13px 20px;
+  font-size: 14px;
+  font-weight: bold;
+}
+.nc-title {
+  position: absolute;
+  top: 14%;
+  left: 4%;
+}
+.nc h1 {
+  font: normal min(8vw, 10svh)/1 CargoDisplay;
+  margin-top: 1.4svh;
+  letter-spacing: -0.025em;
+}
+.nc-title small {
+  color: var(--blue);
+}
+.nc footer {
+  bottom: 0;
+  border-top: 1px solid #85889965;
+}
+.nc footer:before {
+  content: '';
+  position: absolute;
+  top: -2px;
+  height: 3px;
+  background: var(--blue);
+  width: 100%;
+  transform-origin: left;
+  transform: scaleX(var(--progress, 0));
+}
+.nc nav {
+  display: flex;
+  gap: 2vw;
+}
+.nc footer button {
+  padding: 10px 0;
+  text-transform: uppercase;
+}
+.nc button[aria-pressed='true'],
+.nc footer button:hover {
+  color: var(--blue);
+}
+.nc section:is([data-step='3'], [data-step='4']) {
+  color: white;
+  background: #141820;
+  --blue: #ffcd37;
+}
+.nc section:is([data-step='3'], [data-step='4']) header button:last-child {
+  color: #141820;
+}
+.nc section:is([data-step='3'], [data-step='4']) .nc-title {
+  text-shadow: 0 2px 15px #08142e;
+}
+.nc-error {
+  position: absolute;
+  top: 50%;
+  left: 5%;
+  width: 90%;
+}
+.nc #nc-route,
+.nc dialog {
+  background: #111620;
+  color: white;
+  padding: 8vw;
+}
+.nc h2 {
+  font: normal clamp(34px, 7vw, 120px)/1.1 CargoDisplay;
+  margin: 28px 0;
+}
+.nc :is(#nc-route, dialog) p {
+  margin-bottom: 42px;
+  line-height: 1.6;
+  color: #c2c9dc;
+}
+.nc :is(#nc-route, dialog) button {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  gap: 5vw;
+  border-top: 1px solid #ffffff40;
+  padding: 24px 0;
+  text-align: left;
+  font-size: clamp(18px, 2.5vw, 48px);
+}
+.nc :is(#nc-route, dialog) button:hover {
+  color: #ffcd37;
+}
+.nc b {
+  margin-left: auto;
+}
+.nc #nc-route a {
+  display: inline-block;
+  margin-top: 60px;
+}
+.nc dialog {
+  margin: auto;
+  width: min(92%, 440px);
+  padding: 32px;
+}
+.nc dialog::backdrop {
+  background: #061025ad;
+}
+.nc dialog button:first-child {
+  float: right;
+  width: auto;
+  border: none;
+  padding: 0;
+  font-size: 26px;
+}
+.nc dialog button {
+  font-size: 18px;
+  padding: 16px 0;
+}
+.nc dialog h2 {
+  font-size: 40px;
+}
+@media (max-width: 800px) {
+  .nc header span,
+  .nc nav span {
+    display: none;
+  }
+  .nc small,
+  .nc footer {
+    font-size: 10px;
+  }
+  .nc h1 {
+    font-size: 12vw;
+  }
+  .nc header button:last-child {
+    padding: 11px;
+    font-size: 12px;
+  }
+  .nc nav {
+    gap: 3vw;
+  }
+  .nc footer button {
+    min-height: 42px;
+  }
+  .nc-title {
+    top: 16%;
+  }
+  .nc i {
+    width: 20px;
+    height: 18px;
+  }
+}
+
+.nc button:focus-visible {
+  outline: 3px solid #ff9e00;
+  outline-offset: 2px;
+}
+.nc section[data-step='2'] .nc-title {
+  background: #f7f6f1;
+  padding: 10px 18px;
+}
+.nc section[data-step='2'] h1 {
+  font-size: min(9vw, 6svh);
+}
+.nc section:is([data-step='3'], [data-step='4']) header,
+.nc section:is([data-step='3'], [data-step='4']) footer {
+  text-shadow: 0 1px 5px #041632;
+}
+.nc section:is([data-step='3'], [data-step='4']) button {
+  text-shadow: inherit;
+}
+.nc section:is([data-step='3'], [data-step='4']) header button:last-child {
+  text-shadow: none;
+}
+@media (max-width: 800px) {
+  .nc section[data-step='4'] .nc-title {
+    top: 12%;
+  }
+  .nc nav button {
+    min-width: 23px;
+  }
+  .nc footer {
+    letter-spacing: 0;
+  }
+  .nc footer button:first-child {
+    font-size: 9px;
+  }
+  .nc nav {
+    gap: 1vw;
+  }
+}
+
+.nc section:is([data-step='3'], [data-step='4'])::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(
+    #03112480,
+    transparent 32%,
+    transparent 81%,
+    #03112499
+  );
+}
+.nc section header,
+.nc section footer,
+.nc-title {
+  z-index: 1;
+}
