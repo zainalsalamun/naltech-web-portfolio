@@ -1,4 +1,4 @@
-import SneakerShowcase from './SneakerShowcase';
+import ProjectShowcase from './ProjectShowcase';
 import './home-themes.css';
 import './home-motion.css';
 import type { Metadata } from 'next';
@@ -324,7 +324,20 @@ export default function Home() {
             Diskusikan project Anda ↗
           </a>
         </header>
-        <SneakerShowcase />
+        <ProjectShowcase
+          slug="nala-residence"
+          name="Residence"
+          number="41"
+          category="3D Architecture"
+          description="Gulir dari lahan kosong hingga vila dua lantai berdiri. Pilih warna fasad, lalu jelajahi setiap ruang lewat denah interaktif."
+        />
+        <ProjectShowcase
+          slug="nala-sneakers"
+          name="Sneakers"
+          number="40"
+          category="3D E-commerce"
+          description="Gulir untuk melihat lapisan Flux 01 terpisah. Putar sembilan pilihan sepatu di katalog, pilih ukuran, lalu coba simulasi checkout."
+        />
         <p className="nl-swipe">Geser untuk melihat project lainnya →</p>
         <div className="nl-projects">
           {projects.map((project) => (
