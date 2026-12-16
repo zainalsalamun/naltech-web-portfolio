@@ -6,6 +6,20 @@ Website portfolio Naltech untuk menampilkan beberapa contoh landing page kepada 
 
 [![Beranda Naltech Studio di desktop dengan contoh desain website arsitektur](docs/screenshots/naltech.jpg)](https://studio.naltech.web.id/)
 
+### NALA Timepiece · Jam mekanis 3D
+
+Gulir untuk memisahkan lapisan Aureum 01 dan melihat roda gigi bergerak. Setelah jam terpasang kembali, putar model dan pilih warna casing, dial, serta jenis tali.
+
+| Aureum 01 | Komponen jam |
+| --- | --- |
+| [![Aureum 01 dengan dial hijau dan tali kulit](docs/screenshots/nala-timepiece/prolog.jpg)](https://studio.naltech.web.id/demo/nala-timepiece) | [![Lapisan kaca, bezel, dial dan mesin jam yang terpisah](docs/screenshots/nala-timepiece/lapisan.jpg)](https://studio.naltech.web.id/demo/nala-timepiece) |
+
+| Kaliber · mobile | Personalisasi · mobile | Tas belanja · mobile |
+| --- | --- | --- |
+| [![Detail roda gigi jam](docs/screenshots/nala-timepiece/kaliber.jpg)](https://studio.naltech.web.id/demo/nala-timepiece) | [![Pilihan warna dan tali jam](docs/screenshots/nala-timepiece/desain.jpg)](https://studio.naltech.web.id/demo/nala-timepiece) | [![Ringkasan konfigurasi jam sebelum simulasi checkout](docs/screenshots/nala-timepiece/tas.jpg)](https://studio.naltech.web.id/demo/nala-timepiece) |
+
+[Coba demo 3D NALA Timepiece](https://studio.naltech.web.id/demo/nala-timepiece) · [Lihat koleksi](https://studio.naltech.web.id/demo/nala-timepiece#koleksi)
+
 ### NALA Residence · Tur arsitektur 3D
 
 Gulir dari lahan kosong sampai Vila Aruna berdiri. Pilih warna fasad, lalu gunakan denah dua lantai untuk masuk ke ruangan yang ingin dilihat.
@@ -65,6 +79,7 @@ npm run lint
 ## Halaman yang tersedia
 
 - `/` — landing page dan katalog utama Naltech
+- `/demo/nala-timepiece` — eksplorasi mesin jam 3D, personalisasi dan simulasi checkout
 - `/demo/nala-residence` — tur vila 3D dengan pilihan fasad dan denah interaktif
 - `/demo/nala-sneakers` — toko sepatu dengan animasi 3D saat digulir, katalog interaktif, dan simulasi checkout
 - `/demo/senja-coffee` — contoh website coffee shop
