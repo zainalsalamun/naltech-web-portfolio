@@ -141,3 +141,24 @@
 .feature[data-project='nala-burger'] .copy a:hover {
   background: #fff2d7;
 }
+
+.feature[data-project='nala-cargo'] {
+  background: #092653;
+  color: #fff;
+}
+.feature[data-project='nala-cargo'] .copy small {
+  color: #ffcb45;
+}
+.feature[data-project='nala-cargo'] .copy p {
+  color: #d6e3f7;
+}
+.feature[data-project='nala-cargo'] .switcher {
+  border-color: #8ba5c9;
+}
+.feature[data-project='nala-cargo'] .copy a {
+  background: #ffbf24;
+  color: #092653;
+}
+.feature[data-project='nala-cargo'] .copy a:hover {
+  background: #ffda77;
+}

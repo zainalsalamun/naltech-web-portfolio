@@ -326,6 +326,13 @@ export default function Home() {
           </a>
         </header>
         <ProjectShowcase
+          slug="nala-cargo"
+          name="Cargo"
+          number="44"
+          category="3D Logistics Scrollytelling"
+          description="Ikuti kontainer kuning dari depo ke dermaga. Gulir untuk melihat crane memindahkannya dari truk ke kapal yang berlayar menuju Surabaya."
+        />
+        <ProjectShowcase
           slug="nala-burger"
           name="Burger"
           number="43"
