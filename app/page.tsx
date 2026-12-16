@@ -326,6 +326,13 @@ export default function Home() {
           </a>
         </header>
         <ProjectShowcase
+          slug="nala-burger"
+          name="Burger"
+          number="43"
+          category="3D Food Scrollytelling"
+          description="Gulir untuk melihat delapan lapisan burger terurai dan tersusun kembali. Pilih roti, jumlah patty, dan topping, lalu coba simulasi checkout."
+        />
+        <ProjectShowcase
           slug="nala-residence"
           name="Residence"
           number="41"

@@ -10,6 +10,7 @@ interface RouteConfig {
 }
 
 const siteRoutes: RouteConfig[] = [
+  { path: '/demo/nala-burger', changeFrequency: 'monthly', priority: 0.85 },
   {
     path: '/demo/nala-timepiece',
     changeFrequency: 'monthly',

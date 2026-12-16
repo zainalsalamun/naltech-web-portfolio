@@ -120,3 +120,24 @@
 .feature[data-project='nala-residence'] .copy a:hover {
   background: #fff;
 }
+
+.feature[data-project='nala-burger'] {
+  background: #a92315;
+  color: #fff2d7;
+}
+.feature[data-project='nala-burger'] .copy small {
+  color: #ffdc78;
+}
+.feature[data-project='nala-burger'] .copy p {
+  color: inherit;
+}
+.feature[data-project='nala-burger'] .switcher {
+  border-color: #ffdc78;
+}
+.feature[data-project='nala-burger'] .copy a {
+  background: #ffce49;
+  color: #361b12;
+}
+.feature[data-project='nala-burger'] .copy a:hover {
+  background: #fff2d7;
+}
