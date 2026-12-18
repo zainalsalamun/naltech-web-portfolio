@@ -1,0 +1,500 @@
+@font-face {
+  font-family: Rail;
+  src: url(/nala-motors/anton.ttf);
+  font-display: swap;
+}
+.nr {
+  --ink: #102537;
+  --fire: #ec501e;
+  background: #f4f3ec;
+  color: var(--ink);
+  font:
+    15px/1.4 Arial,
+    sans-serif;
+  color-scheme: light;
+}
+.nr * {
+  box-sizing: border-box;
+}
+.nr button,
+.nr select,
+.nr input {
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+  border: 0;
+  background: none;
+  margin: 0;
+  padding: 0;
+}
+.nr button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  font-weight: 700;
+}
+.nr button:hover {
+  opacity: 0.78;
+}
+.nr h1,
+.nr h2,
+.nr p,
+.nr h3 {
+  margin: 0;
+}
+.nr small {
+  font: 700 12px/1.45 monospace;
+  letter-spacing: 0.105em;
+  text-transform: uppercase;
+}
+.nr-scroll {
+  height: 1220svh;
+}
+.nr-stage {
+  position: sticky;
+  top: 0;
+  height: 100svh;
+  overflow: hidden;
+  isolation: isolate;
+  background: radial-gradient(
+    ellipse at 48% 52%,
+    #fff 0%,
+    #f5f4ef 57%,
+    #e3e2dc
+  );
+}
+.nr-stage canvas,
+.nr-stage:before,
+.nr-stage:after {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  content: '';
+}
+.nr-stage canvas {
+  z-index: -1;
+}
+.nr-stage:before {
+  z-index: 2;
+  opacity: var(--fade);
+  background: #09131f;
+}
+.nr-stage:after {
+  z-index: 1;
+  box-shadow: inset 0 -2px #10253726;
+  background: linear-gradient(var(--fire), var(--fire)) left
+    bottom/var(--progress) 4px no-repeat;
+}
+.nr-stage:is(
+  [data-scene='4'],
+  [data-scene='5'],
+  [data-scene='6'],
+  [data-scene='7'],
+  [data-scene='8'],
+  [data-scene='9']
+) {
+  color: white;
+  background: #9ac6dc url(/nala-airlines/sky.webp) center/cover;
+}
+.nr-stage:is([data-scene='8'], [data-scene='9']) {
+  background: linear-gradient(#232954, #e98d69 50%, #15172c 65%);
+}
+.nr-stage:is(
+    [data-scene='4'],
+    [data-scene='5'],
+    [data-scene='6'],
+    [data-scene='7'],
+    [data-scene='8'],
+    [data-scene='9']
+  ):after {
+  background:
+    linear-gradient(var(--fire), var(--fire)) left bottom/var(--progress) 4px
+      no-repeat,
+    linear-gradient(#071422cc, transparent 34%, transparent 65%, #071422cb);
+}
+.nr-stage header,
+.nr-stage footer {
+  position: absolute;
+  z-index: 3;
+  left: 4%;
+  right: 4%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 10svh;
+}
+.nr-stage header {
+  top: 0;
+  border-bottom: 1px solid #858d9038;
+}
+.nr-stage header div {
+  display: flex;
+  gap: 18px;
+}
+.nr .nr-logo {
+  font: bold italic 26px Arial;
+  letter-spacing: -1.6px;
+  gap: 6px;
+}
+.nr-logo i {
+  width: 34px;
+  height: 22px;
+  transform: skew(-28deg);
+  background: repeating-linear-gradient(
+    90deg,
+    var(--fire) 0 8px,
+    transparent 8px 12px
+  );
+  margin-right: 6px;
+}
+.nr-logo span {
+  font: 700 10px monospace;
+  letter-spacing: 0.08em;
+}
+.nr .nr-book {
+  border-radius: 40px;
+  background: var(--fire);
+  color: white;
+  padding: 13px 22px;
+  font-size: 14px;
+}
+.nr-sound svg {
+  width: 19px;
+}
+.nr-hero,
+.nr-caption {
+  position: absolute;
+  top: 14svh;
+  left: 0;
+  right: 0;
+  text-align: center;
+  pointer-events: none;
+}
+.nr-hero {
+  z-index: -2;
+}
+.nr-hero small:before {
+  content: '';
+  display: inline-block;
+  width: 9px;
+  height: 9px;
+  background: var(--fire);
+  margin-right: 10px;
+  border-radius: 50%;
+}
+.nr h1,
+.nr h2 {
+  text-transform: uppercase;
+  font:
+    normal min(16vw, 21svh)/1.12 Rail,
+    Impact,
+    sans-serif;
+  letter-spacing: -0.035em;
+  transform: skew(-9deg);
+  margin-top: 1svh;
+}
+.nr-caption {
+  z-index: 1;
+  top: 12svh;
+}
+.nr h2 {
+  font-size: min(9vw, 8svh);
+}
+.nr-choose {
+  position: absolute;
+  bottom: 11svh;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 3;
+}
+.nr-models {
+  border: 1px solid #0c1b2b24;
+  background: #fffefaeb;
+  color: var(--ink);
+  border-radius: 36px;
+  padding: 5px;
+  display: flex;
+  box-shadow: 0 5px 22px #14263712;
+}
+.nr .nr-models button {
+  padding: 12px 25px;
+  border-radius: 35px;
+  font-size: 14px;
+  flex: 1;
+}
+.nr .nr-models [aria-pressed='true'] {
+  color: white;
+  background: var(--ink);
+}
+.nr-stage footer {
+  bottom: 0;
+  font-size: 13px;
+}
+.nr-stage nav {
+  display: flex;
+  gap: 1vw;
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+}
+.nr-stage nav button {
+  font: 700 12px monospace;
+  opacity: 0.55;
+  padding: 10px 4px;
+}
+.nr-stage nav button[aria-current] {
+  opacity: 1;
+  color: var(--fire);
+  border-bottom: 2px solid;
+}
+.nr-checkout {
+  min-height: 100svh;
+  padding: 5vh 5vw 9vh;
+  background: #102537;
+  color: white;
+}
+.nr-wrap {
+  max-width: 1030px;
+  margin: auto;
+}
+.nr .nr-back {
+  display: flex;
+  margin: 0 0 34px auto;
+  font-size: 13px;
+}
+.nr-checkout h2 {
+  transform: none;
+  margin: 8px 0 30px;
+}
+.nr-checkout form {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 18px;
+}
+.nr-panel,
+.nr-ticket {
+  background: #f8f7f2;
+  color: var(--ink);
+  border-radius: 22px;
+  padding: clamp(18px, 3vw, 38px);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  min-width: 0;
+}
+.nr-panel label {
+  font-size: 13px;
+  font-weight: bold;
+  min-width: 0;
+}
+.nr-panel input,
+.nr-panel select {
+  display: block;
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 9px;
+  padding: 11px;
+  width: 100%;
+  margin-top: 5px;
+  min-width: 0;
+  height: 46px;
+}
+.nr-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+.nr-seats {
+  margin: auto;
+  display: grid;
+  gap: 9px;
+}
+.nr-seats div {
+  display: flex;
+  gap: 9px;
+}
+.nr-seats button {
+  background: #fff;
+  border: 1px solid #a3acad;
+  width: 44px;
+  height: 43px;
+  border-radius: 8px;
+  border-bottom-width: 4px;
+}
+.nr-seats button:is(:nth-child(3), :last-child:nth-child(2)) {
+  margin-left: 26px;
+}
+.nr-seats button:disabled {
+  background: #cdd0d1;
+  color: #7c8386;
+  cursor: default;
+}
+.nr-seats button[aria-pressed='true'] {
+  background: var(--ink);
+  color: white;
+}
+.nr .nr-book:disabled {
+  opacity: 0.6;
+  cursor: default;
+}
+.nr-panel p:last-child {
+  font-size: 12px;
+}
+.nr-ticket {
+  max-width: 550px;
+  margin: auto;
+  text-align: center;
+  align-items: center;
+  overflow-wrap: anywhere;
+}
+.nr-ticket h2 {
+  font-size: clamp(25px, 5vw, 42px);
+  margin: 0;
+}
+.nr-ticket svg {
+  max-width: 100%;
+}
+.nr-error {
+  position: absolute;
+  top: 50%;
+  text-align: center;
+  width: 100%;
+}
+@media (max-width: 850px) {
+  .nr-stage footer small {
+    display: none;
+  }
+  .nr-stage footer {
+    flex-direction: column;
+    height: 10svh;
+    justify-content: flex-start;
+  }
+  .nr-stage nav {
+    position: static;
+    transform: none;
+    gap: 1.8vw;
+  }
+  .nr-stage nav button {
+    font-size: 10px;
+  }
+  .nr .nr-logo {
+    font-size: 21px;
+  }
+  .nr-logo i {
+    width: 24px;
+    height: 18px;
+  }
+  .nr small {
+    font-size: 10px;
+  }
+  .nr-stage header div {
+    gap: 10px;
+  }
+  .nr .nr-book {
+    font-size: 13px;
+    padding: 12px 15px;
+  }
+  .nr .nr-models button {
+    padding: 11px 14px;
+    font-size: 13px;
+  }
+  .nr-hero {
+    top: 19svh;
+  }
+  .nr h1 {
+    font-size: 24vw;
+  }
+  .nr-choose {
+    bottom: 14svh;
+  }
+  .nr-checkout form {
+    grid-template-columns: 1fr;
+  }
+  .nr-checkout .nr-models button {
+    padding: 10px 4px;
+  }
+  .nr-caption {
+    top: 15svh;
+  }
+}
+@media (max-height: 550px) {
+  .nr-stage header {
+    height: 14svh;
+  }
+  .nr-stage nav {
+    display: none;
+  }
+  .nr-hero,
+  .nr-caption {
+    top: 15svh;
+  }
+  .nr h1 {
+    font-size: 17svh;
+  }
+  .nr-choose {
+    bottom: 8svh;
+  }
+  .nr-stage footer {
+    align-items: start;
+  }
+  .nr .nr-models button {
+    padding: 6px 13px;
+  }
+}
+@media (max-width: 370px) {
+  .nr-logo span {
+    display: none;
+  }
+  .nr-seats button {
+    width: 36px;
+  }
+}
+
+.nr-stage:is(
+    [data-scene='4'],
+    [data-scene='5'],
+    [data-scene='6'],
+    [data-scene='7'],
+    [data-scene='8'],
+    [data-scene='9']
+  )
+  .nr-caption {
+  z-index: 2;
+  text-shadow: 0 2px 17px #08142790;
+}
+@media (min-width: 851px) {
+  .nr-hero {
+    top: 12svh;
+  }
+}
+.nr-stage[data-scene='2'] .nr-caption {
+  width: max-content;
+  margin: auto;
+  background: #f7f6f1ed;
+  border-radius: 14px;
+  padding: 8px 20px;
+  box-shadow: 0 4px 24px #11283a14;
+}
+.nr-stage[data-scene='2'] .nr-caption h2 {
+  font-size: min(6vw, 5svh);
+  margin-top: 2px;
+}
+.nr-stage[data-scene='2'] header {
+  background: linear-gradient(#f7f6f1, #f7f6f1dd, transparent);
+  left: 0;
+  right: 0;
+  padding-inline: 4%;
+}
+
+@media (max-width: 640px) {
+  .nr-stage[data-scene='8'] .nr-choose {
+    width: min(96vw, 440px);
+  }
+  .nr-stage[data-scene='8'] .nr-models button {
+    padding: 12px 2px;
+    font-size: clamp(10px, 3.05vw, 13px);
+  }
+}
