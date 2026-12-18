@@ -1,0 +1,419 @@
+@font-face {
+  font-family: Motors;
+  src: url(/nala-motors/anton.ttf);
+  font-display: swap;
+}
+.nm {
+  background: #090a0c;
+  color: #f6f5f2;
+  font:
+    15px/1.45 Arial,
+    sans-serif;
+  --race: #f03820;
+  color-scheme: dark;
+}
+.nm article {
+  height: 920svh;
+}
+.nm section {
+  position: sticky;
+  top: 0;
+  height: 100svh;
+  overflow: hidden;
+  background: radial-gradient(
+    ellipse at 50% 51%,
+    #737780 0,
+    #292b32 40%,
+    #090a0d 80%
+  );
+}
+.nm section[data-road='true'] {
+  background:
+    linear-gradient(#11151e99, transparent 38%),
+    url('/nala-motors/pass.webp') center / cover;
+}
+.nm section:after {
+  position: absolute;
+  inset: 0;
+  content: '';
+  pointer-events: none;
+  background: #090a0c;
+  opacity: var(--fade, 0);
+}
+.nm canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.nm button {
+  font: 600 14px Arial;
+  color: inherit;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: none;
+  border: 0;
+  cursor: pointer;
+  padding: 10px 0;
+}
+.nm button:hover {
+  color: #ff9078;
+}
+.nm header,
+.nm footer,
+.nm header div,
+.nm nav,
+.nm aside div {
+  display: flex;
+  align-items: center;
+  gap: 2vw;
+}
+.nm header,
+.nm footer {
+  position: absolute;
+  left: 4%;
+  right: 4%;
+  height: 11svh;
+  justify-content: space-between;
+  z-index: 3;
+}
+.nm header {
+  top: 0;
+  border-bottom: 1px solid #ffffff30;
+}
+.nm header > button {
+  font: italic 1000 23px Arial;
+  letter-spacing: -1px;
+  gap: 6px;
+}
+.nm header b {
+  font-size: 11px;
+  letter-spacing: 0.06em;
+}
+.nm i {
+  display: block;
+  width: 25px;
+  height: 18px;
+  background: repeating-linear-gradient(
+    90deg,
+    var(--race) 0 6px,
+    transparent 6px 9px
+  );
+  transform: skew(-29deg);
+  margin-right: 6px;
+}
+.nm button.nm-cta {
+  padding: 14px 21px;
+  background: var(--race);
+  color: white;
+  border-radius: 4px;
+}
+.nm button.nm-cta:hover {
+  background: #ba2414;
+}
+.nm-title {
+  position: absolute;
+  top: 15%;
+  left: 4%;
+  right: 4%;
+  text-align: center;
+  pointer-events: none;
+}
+.nm small,
+.nm footer button {
+  font: 700 11px monospace;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+.nm h1,
+.nm h2,
+.nm h3 {
+  font: 400 min(12.8vw, 16svh)/1 Motors;
+  letter-spacing: -0.025em;
+  margin: 1.6svh 0;
+  transform: skew(-9deg);
+  text-transform: uppercase;
+}
+.nm section[data-road='true'] .nm-title {
+  z-index: 1;
+  text-shadow: 0 3px 18px #1119;
+}
+.nm section[data-road='true'] h1 {
+  font-size: min(9vw, 8svh);
+}
+.nm footer {
+  bottom: 0;
+  border-top: 1px solid #ffffff40;
+}
+.nm footer:before {
+  content: '';
+  position: absolute;
+  top: -2px;
+  height: 3px;
+  width: 100%;
+  background: var(--race);
+  transform: scaleX(var(--t, 0));
+  transform-origin: left;
+}
+.nm nav button {
+  opacity: 0.65;
+  padding: 12px 0;
+}
+.nm nav button[aria-pressed='true'] {
+  color: #ff654d;
+  opacity: 1;
+}
+.nm section[data-setup='true'] canvas {
+  width: 62%;
+  touch-action: pan-y;
+  cursor: grab;
+}
+.nm .nm-reset {
+  position: absolute;
+  bottom: 6%;
+  left: 5%;
+  font-size: 12px;
+}
+.nm aside,
+.nm dialog {
+  padding: clamp(20px, 2vw, 42px);
+  background: #181a20;
+  border: 1px solid #ffffff22;
+  border-radius: 14px;
+  overflow: auto;
+}
+.nm aside {
+  position: absolute;
+  right: 4%;
+  top: 14%;
+  max-height: 82%;
+  width: 34%;
+  overscroll-behavior: contain;
+}
+.nm h2 {
+  font-size: clamp(35px, 3vw, 58px);
+}
+.nm h3 {
+  font-size: 26px;
+  margin: 20px 0;
+}
+.nm aside div {
+  gap: 10px;
+}
+.nm p {
+  font-size: 14px;
+  margin: 14px 0 9px;
+  overflow-wrap: anywhere;
+  color: #d3d5db;
+}
+.nm aside div button {
+  padding: 10px;
+  border: 1px solid #ffffff38;
+  border-radius: 5px;
+  font-size: 13px;
+}
+.nm aside div button[aria-pressed='true'] {
+  border-color: white;
+  background: #383b45;
+}
+.nm aside button.nm-dot {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+}
+.nm .nm-dot[aria-pressed='true'] {
+  outline: 1px solid white;
+  outline-offset: 3px;
+}
+.nm aside .nm-cta,
+.nm dialog .nm-cta {
+  width: 100%;
+  justify-content: center;
+  margin-top: 17px;
+}
+.nm summary {
+  cursor: pointer;
+}
+.nm label {
+  display: block;
+  margin: 16px 0;
+}
+.nm input,
+.nm select {
+  display: block;
+  width: 100%;
+  border: 1px solid #ffffff36;
+  background: #101114;
+  padding: 11px;
+  color: #fff;
+  font-size: 16px;
+  border-radius: 4px;
+  margin-top: 5px;
+  accent-color: var(--race);
+}
+.nm dialog {
+  margin: auto;
+  width: min(450px, 92%);
+  max-height: 89svh;
+  color: white;
+}
+.nm dialog::backdrop {
+  background: #000b;
+}
+.nm dialog > button {
+  float: right;
+}
+.nm-error {
+  position: absolute;
+  top: 44%;
+  left: 6%;
+}
+@media (max-width: 900px) {
+  .nm header span,
+  .nm footer small {
+    display: none;
+  }
+  .nm header > button {
+    font-size: 18px;
+  }
+  .nm button.nm-cta {
+    padding: 11px 13px;
+    font-size: 13px;
+  }
+  .nm footer {
+    flex-direction: column;
+    gap: 0;
+    justify-content: center;
+  }
+  .nm nav {
+    gap: 5vw;
+  }
+  .nm footer button {
+    font-size: 10px;
+    padding: 7px 0;
+  }
+  .nm h1 {
+    font-size: 17vw;
+  }
+  .nm-title {
+    top: 20%;
+  }
+  .nm section[data-setup='true'] canvas {
+    top: 10%;
+    width: 100%;
+    height: 34%;
+  }
+  .nm aside {
+    top: 49%;
+    max-height: 49%;
+    width: 94%;
+    right: 3%;
+    padding: 19px;
+  }
+  .nm .nm-reset {
+    bottom: 51.5%;
+    left: 50%;
+    transform: translateX(-50%);
+    white-space: nowrap;
+  }
+  .nm header b {
+    font-size: 9px;
+  }
+}
+@media (max-height: 550px) and (orientation: landscape) {
+  .nm h1 {
+    font-size: 13svh;
+  }
+  .nm-title {
+    top: 13%;
+  }
+  .nm footer {
+    flex-direction: row;
+  }
+  .nm header {
+    height: 14svh;
+  }
+  .nm section[data-setup='true'] canvas {
+    width: 56%;
+    height: 70%;
+  }
+  .nm aside {
+    width: 43%;
+    top: 15%;
+    right: 1%;
+    max-height: 82%;
+  }
+  .nm .nm-reset {
+    left: 4%;
+    bottom: 6%;
+    transform: none;
+  }
+}
+
+.nm .nm-title:not([data-stage='0']) h1 {
+  font-size: min(7.4vw, 8svh);
+}
+.nm footer {
+  background: linear-gradient(transparent, #0003);
+}
+@media (max-width: 900px) {
+  .nm .nm-title:not([data-stage='0']) h1 {
+    font-size: 11vw;
+  }
+  .nm aside {
+    overscroll-behavior: auto;
+  }
+}
+
+.nm-title {
+  z-index: 1;
+}
+.nm .nm-title[data-stage='0'] h1 {
+  font-size: min(11vw, 13svh);
+}
+.nm section[data-road='true'] footer {
+  background: #090a0c80;
+}
+@media (max-width: 900px) {
+  .nm .nm-title[data-stage='0'] h1 {
+    font-size: 17vw;
+  }
+}
+
+.nm section .nm-lineup {
+  display: flex;
+  gap: 3px;
+  background: #161719ef;
+  border: 1px solid #ffffff33;
+  padding: 4px;
+  border-radius: 24px;
+  width: min(330px, 95%);
+  margin: 8px auto;
+}
+.nm section > .nm-lineup {
+  position: absolute;
+  z-index: 5;
+  bottom: 10svh;
+  left: 50%;
+  transform: translateX(-50%);
+}
+.nm section .nm-lineup button {
+  display: grid;
+  place-items: center;
+  flex: 1;
+  border: 0;
+  padding: 10px 3px;
+  font-size: 13px;
+  font-weight: 700;
+  border-radius: 22px;
+  background: transparent;
+  color: white;
+}
+.nm section .nm-lineup button[aria-pressed='true'] {
+  background: #df291c;
+  color: white;
+}
+.nm section .nm-lineup button:hover {
+  box-shadow: inset 0 0 0 1px #fff8;
+}
