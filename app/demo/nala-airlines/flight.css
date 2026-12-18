@@ -1,0 +1,372 @@
+.na {
+  background: #071327;
+  color: #f8fbff;
+  font:
+    16px/1.5 Arial,
+    sans-serif;
+  --electric: #2157ed;
+}
+.na button,
+.na a {
+  font: inherit;
+  cursor: pointer;
+  background: none;
+  color: inherit;
+  border: none;
+  padding: 0;
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+}
+.na article {
+  height: 880svh;
+}
+.na section {
+  height: 100svh;
+  position: sticky;
+  top: 0;
+  overflow: hidden;
+  background: url('/nala-airlines/sky.webp') center / cover;
+}
+.na section:before,
+.na section:after,
+.na canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+.na section:before {
+  content: '';
+  background: linear-gradient(#4884c3, #eef6ff 52%, #78919d);
+  opacity: clamp(0, (0.53 - var(--f, 0)) * 12, 1);
+}
+.na section:after {
+  content: '';
+  background:
+    linear-gradient(#020c20d9, transparent 41%, transparent 65%, #030c20dc),
+    rgba(239, 245, 255, var(--mist, 0));
+}
+.na header,
+.na footer,
+.na-words,
+.na-error {
+  position: absolute;
+  left: 5%;
+  right: 5%;
+  z-index: 1;
+}
+.na header,
+.na footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 11svh;
+  font-size: 14px;
+}
+.na header {
+  border-bottom: 1px solid #ffffff42;
+}
+.na header button {
+  font-weight: 900;
+  letter-spacing: 0.06em;
+  font-style: italic;
+  font-size: 23px;
+}
+.na em {
+  font-size: 11px;
+  letter-spacing: 0.18em;
+}
+.na header a,
+.na .na-primary {
+  background: var(--electric);
+  padding: 12px 21px;
+  border-radius: 32px;
+  color: white;
+  font-weight: bold;
+}
+.na header span,
+.na small {
+  font: 600 12px monospace;
+  letter-spacing: 0.11em;
+  text-transform: uppercase;
+}
+.na-words {
+  top: 16%;
+  pointer-events: none;
+  text-shadow: 0 2px 22px #00102a88;
+}
+.na h1,
+.na h2 {
+  font: 500 clamp(44px, 6vw, 108px)/1.04 Arial;
+  letter-spacing: -0.068em;
+  margin: 14px 0;
+}
+.na footer {
+  bottom: 0;
+  border-top: 1px solid #ffffff45;
+}
+.na footer:before {
+  content: '';
+  position: absolute;
+  top: -2px;
+  background: #79dcff;
+  transform-origin: left;
+  transform: scaleX(var(--f, 0));
+  width: 100%;
+  height: 3px;
+}
+.na nav {
+  display: flex;
+  gap: 2vw;
+}
+.na nav button {
+  font-size: 12px;
+  opacity: 0.68;
+  padding: 10px 0;
+}
+.na nav button[aria-pressed='true'] {
+  opacity: 1;
+  color: #9beaff;
+}
+.na-error {
+  top: 48%;
+  background: #071327;
+  padding: 18px;
+}
+.na #na-book {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6vw;
+  align-items: center;
+  padding: 7vw;
+  background: radial-gradient(circle at 15% 40%, #123567, #06152e 65%);
+}
+.na-route svg {
+  max-height: 36vh;
+  width: 100%;
+  font: 4px monospace;
+  fill: white;
+}
+.na-route p {
+  font-size: 22px;
+}
+.na-card {
+  background: #f3f7fd;
+  color: #112647;
+  border-radius: 24px;
+  padding: clamp(22px, 3vw, 50px);
+  min-width: 0;
+}
+.na h3 {
+  font-size: 28px;
+  letter-spacing: -0.05em;
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+.na-card p {
+  margin-top: 12px;
+  font-size: 13px;
+}
+.na-fields {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin: 20px 0;
+}
+.na label {
+  display: block;
+  font-size: 13px;
+  font-weight: bold;
+  min-width: 0;
+}
+.na input,
+.na select {
+  display: block;
+  width: 100%;
+  min-width: 0;
+  padding: 10px;
+  background: white;
+  border: 1px solid #d0d9ea;
+  border-radius: 8px;
+  margin-top: 5px;
+  font: 16px Arial;
+  color: #14203f;
+}
+.na-seat-area {
+  grid-template-columns: 1fr auto;
+}
+.na-seats {
+  perspective: 550px;
+}
+.na-seats div {
+  display: flex;
+  gap: 5px;
+  margin-bottom: 5px;
+  justify-content: space-between;
+}
+.na-seats button {
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 24px;
+  font-size: 11px;
+  background: #c4d6f0;
+  border-radius: 6px;
+  border-bottom: 4px solid #98b2da;
+}
+.na-seats button:nth-child(3) {
+  margin-left: 16px;
+}
+.na-seats div:nth-child(-n + 4) button {
+  width: 46%;
+  background: #f6d4a1;
+  border-color: #caa168;
+}
+.na-seats button:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+.na .na-seats button[aria-pressed='true'],
+.na .na-seats button:enabled:hover {
+  background: #184cd7;
+  color: white;
+  border-color: #152668;
+}
+.na .na-primary {
+  justify-content: center;
+  width: 100%;
+  font-size: 15px;
+}
+.na .na-primary:disabled {
+  opacity: 0.55;
+}
+.na-pass {
+  display: grid;
+  text-align: center;
+  justify-items: center;
+  gap: 14px;
+}
+.na-pass h2 {
+  font-size: clamp(34px, 4vw, 66px);
+}
+@media (max-width: 950px) {
+  .na nav span,
+  .na header span {
+    display: none;
+  }
+  .na #na-book {
+    grid-template-columns: 1fr;
+    padding: 56px 5%;
+  }
+  .na nav {
+    gap: 3vw;
+  }
+  .na header button {
+    font-size: 18px;
+  }
+  .na header a {
+    padding: 10px 13px;
+    font-size: 13px;
+  }
+  .na h1 {
+    font-size: min(10vw, 7svh);
+  }
+  .na footer,
+  .na small,
+  .na nav button {
+    font-size: 10px;
+  }
+  .na footer button {
+    gap: 3px;
+  }
+  .na-seats button {
+    width: 28px;
+  }
+  .na-route svg {
+    height: 180px;
+  }
+  .na-seat-area {
+    gap: 4px;
+  }
+  .na-card {
+    padding: 16px;
+  }
+  .na em {
+    font-size: 9px;
+  }
+}
+@media print {
+  .na article,
+  .na-route,
+  .na-pass button {
+    display: none !important;
+  }
+  .na #na-book {
+    display: block;
+    background: white;
+  }
+}
+.na section[data-cabin='true'] canvas {
+  pointer-events: auto;
+  cursor: pointer;
+}
+.na .na-tip {
+  position: absolute;
+  z-index: 2;
+  bottom: 15%;
+  left: 50%;
+  transform: translateX(-50%);
+  white-space: nowrap;
+  background: #071327df;
+  border: 1px solid #ffffff55;
+  border-radius: 28px;
+  padding: 10px 17px;
+  font-size: 13px;
+}
+.na-words {
+  opacity: clamp(
+    0,
+    max((0.693 - var(--f, 0)) * 45, (var(--f, 0) - 0.786) * 42),
+    1
+  );
+}
+
+.na-sea {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: url('/nala-airlines/sea.webp') center/cover;
+  opacity: clamp(
+    0,
+    min((var(--f, 0) - 0.49) * 32, (0.612 - var(--f, 0)) * 25),
+    1
+  );
+  transform: scale(1.22) translateX(clamp(-8%, (0.55 - var(--f, 0)) * 120%, 8%));
+}
+.na section:after {
+  box-shadow: inset 0 0 0 100vmax
+    rgba(3, 12, 28, clamp(0, 1 - abs(var(--f, 0) - 0.957) * 135, 1));
+}
+.na nav {
+  gap: 1.25vw;
+}
+@media (max-width: 1100px) {
+  .na nav span {
+    display: none;
+  }
+}
+@media (max-width: 560px) {
+  .na footer {
+    flex-direction: column;
+    justify-content: center;
+    gap: 3px;
+  }
+  .na nav {
+    gap: 5vw;
+  }
+  .na nav button {
+    padding: 5px 0;
+  }
+}
