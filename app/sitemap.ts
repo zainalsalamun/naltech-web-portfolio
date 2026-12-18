@@ -10,6 +10,9 @@ interface RouteConfig {
 }
 
 const siteRoutes: RouteConfig[] = [
+  { path: '/demo/nala-railway', changeFrequency: 'monthly', priority: 0.85, images: [`${siteUrl}/nala-railway/cover.jpg`] },
+  { path: '/demo/nala-motors', changeFrequency: 'monthly', priority: 0.85 },
+  { path: '/demo/nala-airlines', changeFrequency: 'monthly', priority: 0.85 },
   { path: '/demo/nala-cargo', changeFrequency: 'monthly', priority: 0.85 },
   { path: '/demo/nala-burger', changeFrequency: 'monthly', priority: 0.85 },
   {

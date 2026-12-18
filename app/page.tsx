@@ -326,6 +326,27 @@ export default function Home() {
           </a>
         </header>
         <ProjectShowcase
+          slug="nala-railway"
+          name="Railway"
+          number="47"
+          category="3D Railway Scrollytelling"
+          description="Rakit Heritage, Urban, atau Velocity, lalu lihat perjalanan dari balik kemudi masinis. Bandingkan tiga kelas kabin, kunjungi gerbong makan, dan pilih kursi hingga e-ticket simulasi terbit."
+        />
+        <ProjectShowcase
+          slug="nala-motors"
+          name="Motors"
+          number="46"
+          category="3D Automotive Scrollytelling"
+          description="Pilih NIMAX, PICEX, VAKRIYO, atau R07. Gulir untuk merakit motor dan melihat jalan dari balik setang. Atur warna, velg, dan knalpot sebelum simulasi booking test ride."
+        />
+        <ProjectShowcase
+          slug="nala-airlines"
+          name="Airlines"
+          number="45"
+          category="3D Aviation Scrollytelling"
+          description="Ikuti pesawat dari hanggar hingga terbang di atas laut. Jelajahi kabin dan kokpit, lalu pilih kursi dan buat boarding pass dalam simulasi pemesanan."
+        />
+        <ProjectShowcase
           slug="nala-cargo"
           name="Cargo"
           number="44"
